@@ -1,0 +1,88 @@
+.tarjeta-imagen {
+  position: relative;
+  overflow: hidden;
+  border-radius: 10px;
+  background: #efefef;
+}
+
+.foto {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 4;
+  object-fit: cover;
+}
+
+.corazon {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  display: grid;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  border: 0;
+  background: #fff;
+  color: #282828;
+  font: 24px / 1 Georgia, serif;
+}
+
+.corazon[aria-pressed="true"] {
+  color: #bd1436;
+}
+
+.visitar {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  padding: 7px 12px;
+  border-radius: 20px;
+  background: #bd1436;
+  color: #fff;
+  font-size: 13px;
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.autor {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  margin-top: -20px;
+  padding-inline: 8px;
+  font-size: 13px;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+
+.autor p {
+  margin: 0;
+}
+
+.autor a {
+  color: inherit;
+}
+
+.credito {
+  color: #555;
+  font-size: 12px;
+}
+
+.avatar {
+  width: 40px;
+  height: 40px;
+  border: 3px solid #fff;
+  border-radius: 50%;
+  background: #efefef;
+  object-fit: cover;
+}
+
+@media (max-width: 640px) {
+  .foto {
+    aspect-ratio: 4 / 3;
+  }
+}

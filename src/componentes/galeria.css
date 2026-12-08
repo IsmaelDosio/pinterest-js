@@ -1,0 +1,32 @@
+.galeria {
+  width: min(100% - 24px, 1440px);
+  margin-inline: auto;
+  padding-block: 10px 32px;
+}
+
+.estado {
+  margin: 0;
+}
+
+.estado:not(:empty) {
+  margin-block: 16px 22px;
+}
+
+.cuadricula {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 24px 12px;
+}
+
+@media (max-width: 960px) {
+  .cuadricula {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 640px) {
+  .cuadricula {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+}
